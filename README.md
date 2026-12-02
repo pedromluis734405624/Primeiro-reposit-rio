@@ -1,2 +1,2 @@
-# Primeiro-reposit-rio
+# Primeiro-repositrio
 Primeiro repositório
